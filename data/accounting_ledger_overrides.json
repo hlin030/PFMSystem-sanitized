@@ -1,0 +1,213 @@
+{
+  "items": {
+    "expense|2024-01-27 09:39:23|居家物业|物业管理|银行卡|-484.11|示例物业|物业费": {
+      "type": "expense",
+      "merchant": "示例物业",
+      "account": "银行卡",
+      "category": "行车交通",
+      "subcategory": "停车费",
+      "note": "脱敏示例：由待分类改为停车费",
+      "dateTime": "2024-01-27 09:39:23",
+      "amount": "-484.11",
+      "deleted": false
+    },
+    "expense|2024-01-06 10:04:12|食品酒水|食品采购|支付宝|-121.34|示例生鲜超市|周末采购": {
+      "type": "expense",
+      "merchant": "示例生鲜超市",
+      "account": "支付宝",
+      "category": "食品酒水",
+      "subcategory": "食品采购",
+      "note": "脱敏示例：同商户规则修正",
+      "dateTime": "2024-01-06 10:04:12",
+      "amount": "-121.34",
+      "deleted": false
+    },
+    "expense|2024-02-15 17:22:39|行车交通|公共交通|交通卡|-4.00|示例地铁|通勤地铁": {
+      "type": "expense",
+      "merchant": "示例地铁",
+      "account": "交通卡",
+      "category": "医疗保健",
+      "subcategory": "药品费",
+      "note": "脱敏示例：关键词修正",
+      "dateTime": "2024-02-15 17:22:39",
+      "amount": "-4",
+      "deleted": false
+    },
+    "expense|2024-03-26 08:50:12|居家物业|水电煤气|支付宝|-325.48|示例公用事业|水电燃气": {
+      "type": "expense",
+      "merchant": "示例公用事业",
+      "account": "支付宝",
+      "category": "行车交通",
+      "subcategory": "停车费",
+      "note": "脱敏示例：由待分类改为停车费",
+      "dateTime": "2024-03-26 08:50:12",
+      "amount": "-325.48",
+      "deleted": false
+    },
+    "expense|2024-03-05 14:08:18|人情往来|微信红包|微信支付|-200.00|示例亲友|节日红包": {
+      "type": "expense",
+      "merchant": "示例亲友",
+      "account": "微信支付",
+      "category": "食品酒水",
+      "subcategory": "食品采购",
+      "note": "脱敏示例：同商户规则修正",
+      "dateTime": "2024-03-05 14:08:18",
+      "amount": "-200",
+      "deleted": false
+    },
+    "expense|2024-04-14 16:35:38|行车交通|公共交通|交通卡|-5.37|示例地铁|通勤地铁": {
+      "type": "expense",
+      "merchant": "示例地铁",
+      "account": "交通卡",
+      "category": "医疗保健",
+      "subcategory": "药品费",
+      "note": "脱敏示例：关键词修正",
+      "dateTime": "2024-04-14 16:35:38",
+      "amount": "-5.37",
+      "deleted": false
+    },
+    "expense|2024-05-25 19:01:01|居家物业|房租|银行卡|-5,200.00|示例租赁|月度房租": {
+      "type": "expense",
+      "merchant": "示例租赁",
+      "account": "银行卡",
+      "category": "行车交通",
+      "subcategory": "停车费",
+      "note": "脱敏示例：由待分类改为停车费",
+      "dateTime": "2024-05-25 19:01:01",
+      "amount": "-5200",
+      "deleted": false
+    },
+    "expense|2024-05-05 09:31:11|食品酒水|食品采购|支付宝|-118.60|示例生鲜超市|周末采购": {
+      "type": "expense",
+      "merchant": "示例生鲜超市",
+      "account": "支付宝",
+      "category": "食品酒水",
+      "subcategory": "食品采购",
+      "note": "脱敏示例：同商户规则修正",
+      "dateTime": "2024-05-05 09:31:11",
+      "amount": "-118.6",
+      "deleted": false
+    },
+    "expense|2024-06-13 15:48:37|行车交通|公共交通|交通卡|-6.74|示例地铁|通勤地铁": {
+      "type": "expense",
+      "merchant": "示例地铁",
+      "account": "交通卡",
+      "category": "医疗保健",
+      "subcategory": "药品费",
+      "note": "脱敏示例：关键词修正",
+      "dateTime": "2024-06-13 15:48:37",
+      "amount": "-6.74",
+      "deleted": false
+    },
+    "expense|2024-07-24 18:12:50|休闲娱乐|旅游度假|信用卡|-621.37|示例酒店|短途旅行住宿": {
+      "type": "expense",
+      "merchant": "示例酒店",
+      "account": "信用卡",
+      "category": "行车交通",
+      "subcategory": "停车费",
+      "note": "脱敏示例：由待分类改为停车费",
+      "dateTime": "2024-07-24 18:12:50",
+      "amount": "-621.37",
+      "deleted": false
+    },
+    "expense|2024-07-04 13:33:07|金融保险|保险费|银行卡|-1,204.11|示例保险|年度保险": {
+      "type": "expense",
+      "merchant": "示例保险",
+      "account": "银行卡",
+      "category": "食品酒水",
+      "subcategory": "食品采购",
+      "note": "脱敏示例：同商户规则修正",
+      "dateTime": "2024-07-04 13:33:07",
+      "amount": "-1204.11",
+      "deleted": false
+    },
+    "expense|2024-08-12 14:01:36|行车交通|公共交通|交通卡|-8.11|示例地铁|通勤地铁": {
+      "type": "expense",
+      "merchant": "示例地铁",
+      "account": "交通卡",
+      "category": "医疗保健",
+      "subcategory": "药品费",
+      "note": "脱敏示例：关键词修正",
+      "dateTime": "2024-08-12 14:01:36",
+      "amount": "-8.11",
+      "deleted": false
+    },
+    "expense|2024-09-23 17:23:39|休闲娱乐|看电影|微信支付|-88.74|示例影城|周末电影": {
+      "type": "expense",
+      "merchant": "示例影城",
+      "account": "微信支付",
+      "category": "行车交通",
+      "subcategory": "停车费",
+      "note": "脱敏示例：由待分类改为停车费",
+      "dateTime": "2024-09-23 17:23:39",
+      "amount": "-88.74",
+      "deleted": false
+    },
+    "expense|2024-09-04 11:59:03|食品酒水|早午晚餐|微信支付|-44.17|示例餐厅|工作日晚餐": {
+      "type": "expense",
+      "merchant": "示例餐厅",
+      "account": "微信支付",
+      "category": "食品酒水",
+      "subcategory": "食品采购",
+      "note": "脱敏示例：同商户规则修正",
+      "dateTime": "2024-09-04 11:59:03",
+      "amount": "-44.17",
+      "deleted": false
+    },
+    "expense|2024-10-11 13:14:35|行车交通|公共交通|交通卡|-9.48|示例地铁|通勤地铁": {
+      "type": "expense",
+      "merchant": "示例地铁",
+      "account": "交通卡",
+      "category": "医疗保健",
+      "subcategory": "药品费",
+      "note": "脱敏示例：关键词修正",
+      "dateTime": "2024-10-11 13:14:35",
+      "amount": "-9.48",
+      "deleted": false
+    },
+    "expense|2024-11-22 16:34:28|医疗保健|挂号费|支付宝|-54.11|示例医院|门诊挂号": {
+      "type": "expense",
+      "merchant": "示例医院",
+      "account": "支付宝",
+      "category": "行车交通",
+      "subcategory": "停车费",
+      "note": "脱敏示例：由待分类改为停车费",
+      "dateTime": "2024-11-22 16:34:28",
+      "amount": "-54.11",
+      "deleted": false
+    },
+    "expense|2024-11-03 12:58:56|交流通讯|手机费|银行卡|-100.37|示例运营商|月度话费": {
+      "type": "expense",
+      "merchant": "示例运营商",
+      "account": "银行卡",
+      "category": "食品酒水",
+      "subcategory": "食品采购",
+      "note": "脱敏示例：同商户规则修正",
+      "dateTime": "2024-11-03 12:58:56",
+      "amount": "-100.37",
+      "deleted": false
+    },
+    "expense|2024-12-10 12:27:34|行车交通|公共交通|交通卡|-4.00|示例地铁|通勤地铁": {
+      "type": "expense",
+      "merchant": "示例地铁",
+      "account": "交通卡",
+      "category": "医疗保健",
+      "subcategory": "药品费",
+      "note": "脱敏示例：关键词修正",
+      "dateTime": "2024-12-10 12:27:34",
+      "amount": "-4",
+      "deleted": false
+    },
+    "expense|2024-01-07 16:00:40|默认一级分类-支出|商户消费|微信支付|-73.20|示例待分类商户|需要人工分类的流水": {
+      "type": "expense",
+      "merchant": "示例待分类商户",
+      "account": "微信支付",
+      "category": "默认一级分类-支出",
+      "subcategory": "商户消费",
+      "note": "脱敏示例：删除重复流水",
+      "dateTime": "2024-01-07 16:00:40",
+      "amount": "-73.2",
+      "deleted": true
+    }
+  }
+}

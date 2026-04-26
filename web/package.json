@@ -1,0 +1,28 @@
+{
+  "name": "pfmsystem-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cf:build": "vite build",
+    "cf:deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^5.6.3",
+    "lucide-react": "^1.7.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.5",
+    "wrangler": "^4.83.0"
+  }
+}

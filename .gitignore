@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+web/node_modules/
+web/.wrangler/
+web/.vite/
+web/dist/
+web/.vite-*.log
+web/preview-*.log
+web/assets-manifest.local.json
+web/assets-upload-result.local.json
+web/tmp-*
+
+artifacts/
+*.log
+*.sqlite3

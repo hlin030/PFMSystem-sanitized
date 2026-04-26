@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "id": "expense|2026-03-03 08:20:00|||现金|38.50|示例手工早餐|SANITIZED-MANUAL-001",
+      "type": "expense",
+      "amount": "¥38.50",
+      "merchant": "示例手工早餐",
+      "account": "现金",
+      "financialAccount": "",
+      "category": "食品酒水",
+      "subcategory": "早午晚餐",
+      "note": "手动补记早餐",
+      "datetime": "2026-03-03 08:20:00",
+      "savedAt": "2026-04-26T00:00:00.000000",
+      "scope": "手动记账",
+      "transactionNo": "SANITIZED-MANUAL-001"
+    },
+    {
+      "id": "expense|2026-03-05 18:10:00|||微信支付|16.00|示例共享单车|SANITIZED-MANUAL-002",
+      "type": "expense",
+      "amount": "¥16.00",
+      "merchant": "示例共享单车",
+      "account": "微信支付",
+      "financialAccount": "",
+      "category": "行车交通",
+      "subcategory": "共享单车",
+      "note": "扫码骑行",
+      "datetime": "2026-03-05 18:10:00",
+      "savedAt": "2026-04-26T00:00:00.000000",
+      "scope": "手动记账",
+      "transactionNo": "SANITIZED-MANUAL-002"
+    },
+    {
+      "id": "income|2026-03-08 12:00:00|||支付宝|200.00|示例退款商户|SANITIZED-MANUAL-003",
+      "type": "income",
+      "amount": "¥200.00",
+      "merchant": "示例退款商户",
+      "account": "支付宝",
+      "financialAccount": "",
+      "category": "其他收入",
+      "subcategory": "退款",
+      "note": "退货退款",
+      "datetime": "2026-03-08 12:00:00",
+      "savedAt": "2026-04-26T00:00:00.000000",
+      "scope": "手动记账",
+      "transactionNo": "SANITIZED-MANUAL-003"
+    },
+    {
+      "id": "expense|2026-03-12 09:30:00|||信用卡|688.00|示例体检中心|SANITIZED-MANUAL-004",
+      "type": "expense",
+      "amount": "¥688.00",
+      "merchant": "示例体检中心",
+      "account": "信用卡",
+      "financialAccount": "示例信用卡",
+      "category": "医疗保健",
+      "subcategory": "检查费",
+      "note": "年度体检",
+      "datetime": "2026-03-12 09:30:00",
+      "savedAt": "2026-04-26T00:00:00.000000",
+      "scope": "手动记账",
+      "transactionNo": "SANITIZED-MANUAL-004"
+    },
+    {
+      "id": "expense|2026-03-15 20:30:00|||银行卡|128.00|示例待分类商户|SANITIZED-MANUAL-005",
+      "type": "expense",
+      "amount": "¥128.00",
+      "merchant": "示例待分类商户",
+      "account": "银行卡",
+      "financialAccount": "",
+      "category": "默认一级分类-支出",
+      "subcategory": "商户消费",
+      "note": "待确认分类",
+      "datetime": "2026-03-15 20:30:00",
+      "savedAt": "2026-04-26T00:00:00.000000",
+      "scope": "手动记账",
+      "transactionNo": "SANITIZED-MANUAL-005"
+    }
+  ]
+}
